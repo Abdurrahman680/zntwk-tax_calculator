@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tax Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="favicon.ico">
+</head>
+<body>
+    <div class="calculator-container">
+        <h1>Income Tax Calculator</h1>
+        
+        <div class="input-group">
+            <label for="income">Annual Income ($):</label>
+            <input type="number" id="income" placeholder="Enter your income" min="0" step="1000">
+        </div>
+
+        <button id="calculateBtn">Calculate Tax</button>
+
+        <div class="result-box" id="resultBox">
+            <h2>Estimated Tax</h2>
+            <p class="tax-amount" id="taxAmount">$0.00</p>
+            
+            <div class="breakdown">
+                <p>Effective Tax Rate: <span id="effectiveRate">0%</span></p>
+                <p>Net Income: <span id="netIncome">$0.00</span></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Load logic scripts -->
+    <script src="taxCalculator.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

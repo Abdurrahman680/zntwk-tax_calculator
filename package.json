@@ -1,0 +1,12 @@
+{
+  "name": "zntwk-tax_calculator",
+  "version": "1.0.0",
+  "description": "Tax Calculator Project",
+  "main": "taxCalculator.js",
+  "scripts": {
+    "test": "jasmine"
+  },
+  "devDependencies": {
+    "jasmine": "^5.1.0"
+  }
+}
